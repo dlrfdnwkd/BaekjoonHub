@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" role="img" aria-label="BaekjoonHub 수정판. 푼 문제를 GitHub에 자동으로. JavaScript · 크롬 확장" font-family="Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a2c"/><stop offset="1" stop-color="#182540"/></linearGradient></defs>
+<rect width="860" height="180" rx="16" fill="url(#g)"/>
+<rect x="40" y="40" width="38" height="5" rx="2.5" fill="#35c79f"/>
+<text x="39" y="84" font-size="33" font-weight="800" text-anchor="start" fill="#eaf1ff">BaekjoonHub 수정판</text>
+<text x="40" y="116" font-size="18" font-weight="600" text-anchor="start" fill="#eaf1ff">푼 문제를 GitHub에 자동으로</text>
+<text x="40" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#a3b6d6">JavaScript · 크롬 확장</text>
+<rect x="560" y="66" width="92" height="48" rx="8" fill="#1d2b47" stroke="#3a4f77" stroke-width="2"/><text x="606.0" y="95.0" font-size="14" font-weight="700" text-anchor="middle" fill="#eaf1ff">문제 풀이</text><line x1="660" y1="90" x2="688" y2="90" stroke="#7ea6f0" stroke-width="2" stroke-linecap="round"/><path d="M682 85L690 90L682 95" fill="none" stroke="#7ea6f0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="716" cy="90" r="19" fill="#35c79f"/><path d="M707 90l6 6l12-13" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="742" y1="90" x2="766" y2="90" stroke="#7ea6f0" stroke-width="2" stroke-linecap="round"/><path d="M760 85L768 90L760 95" fill="none" stroke="#7ea6f0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="774" y="66" width="68" height="48" rx="8" fill="#1d2b47" stroke="#3a4f77" stroke-width="2"/><text x="808.0" y="95.0" font-size="14" font-weight="700" text-anchor="middle" fill="#eaf1ff">커밋</text>
+</svg>

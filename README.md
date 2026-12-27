@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="BaekjoonHub 수정판. 푼 문제를 GitHub에 자동으로. JavaScript · 크롬 확장" width="100%">
+</picture>
+
 # BaekjoonHub (개인 수정판)
 
 백준과 프로그래머스에서 푼 문제를 GitHub에 자동으로 올리는 크롬 확장 프로그램 [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)를 제가 쓰기 좋게 고친 버전입니다. **원래 기능과 설치 방법은 원본 저장소를 보세요.**
